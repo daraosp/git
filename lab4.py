@@ -5,6 +5,11 @@ from typing import List, Iterator, Optional, Any
 from abc import ABC, abstractmethod
 
 #ветка А
+
+
+#ветка Б
+
+
 class BaseEntity(ABC):
 
     def __init__(self, entity_id: int):
