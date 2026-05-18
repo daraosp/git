@@ -143,7 +143,7 @@ class SevereRainfallRecord(RainfallRecord):
 
         if self.rainfall > 5.0:
             return f"Опасность: {self.rainfall} мм/ч"
-        elif self.rainfall > 2.0:
+        elif self.rainfall > 3.0:
             return f"Внимание: {self.rainfall} мм/ч"
         else:
             return f"Безопасно: {self.rainfall} мм/ч"
@@ -239,7 +239,7 @@ class RainfallCollection:
         for record in self._records:
             if record.rainfall > 5.0:
                 yield (record, "красный")
-            elif record.rainfall > 2.0:
+            elif record.rainfall > 3.0:
                 yield (record, "желтый")
             else:
                 yield (record, "зеленый")
